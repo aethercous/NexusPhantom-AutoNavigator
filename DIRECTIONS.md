@@ -1,4 +1,4 @@
-# Directions — NexusPhantom-AutoNavigator
+# Directions — agentic-web-navigator
 
 ## What this is
 Lightweight autonomous navigator agent (HTTP + HTML, no heavy browser). Given a start URL and a goal, it repeatedly chooses the best next link until the goal is satisfied or steps run out.

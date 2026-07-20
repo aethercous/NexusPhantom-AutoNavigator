@@ -1,4 +1,4 @@
-# NexusPhantom-AutoNavigator
+# agentic-web-navigator
 
 Goal-driven HTTP/HTML navigation agent.
 

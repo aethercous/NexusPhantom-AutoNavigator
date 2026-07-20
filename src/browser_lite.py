@@ -4,7 +4,7 @@ import httpx
 from bs4 import BeautifulSoup
 
 def open_page(url: str) -> dict:
-    with httpx.Client(follow_redirects=True, timeout=30.0, headers={"User-Agent": "NexusPhantom-AutoNavigator/1.0"}) as c:
+    with httpx.Client(follow_redirects=True, timeout=30.0, headers={"User-Agent": "agentic-web-navigator/1.0"}) as c:
         r = c.get(url)
         r.raise_for_status()
         html = r.text
